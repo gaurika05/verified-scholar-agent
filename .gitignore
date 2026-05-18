@@ -1,0 +1,10 @@
+.env
+.venv
+venv/
+chroma_db/
+tested_retry_logic.txt
+__pycache__
+.DS_Store
+.cursor
+.vscode
+.pytest_cache

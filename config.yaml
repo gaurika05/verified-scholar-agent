@@ -1,0 +1,22 @@
+llm:
+  model: gpt-4o-mini
+  temperature: 0
+
+retrieval:
+  chunk_size: 1000
+  chunk_overlap: 200
+  top_k: 4
+
+vector_store:
+  persist_directory: ./chroma_db
+
+agent:
+  max_retries: 2
+
+# Default notebook/project id (maps to Chroma collection scholar_{project_id})
+default_project: default
+
+# Seed sources ingested when running: python -m app ingest
+sources:
+  - type: url
+    path: https://blog.langchain.dev/langgraph/

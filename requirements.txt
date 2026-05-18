@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-chroma
+langchain-openai
+langgraph 
+langsmith 
+pydantic
+pypdf
+beautifulsoup4
+python-dotenv
+pyyaml
+streamlit
